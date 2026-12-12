@@ -4,7 +4,7 @@
 //
 
 cc_library_shared {
-    name: "vendor.lineage.accessories-support-ndk",
+    name: "vendor.strix.accessories-support-ndk",
     vendor: true,
     srcs: [
         "Accessories.cpp",
@@ -15,16 +15,16 @@ cc_library_shared {
         "libbase",
         "libbinder_ndk",
         "libcutils",
-        "vendor.lineage.accessories-V1-ndk",
+        "vendor.strix.accessories-V1-ndk",
     ],
     export_include_dirs: ["include"],
-    export_shared_lib_headers: ["vendor.lineage.accessories-V1-ndk"],
+    export_shared_lib_headers: ["vendor.strix.accessories-V1-ndk"],
 }
 
 cc_defaults {
-    name: "vendor.lineage.accessories-support-ndk-defaults",
+    name: "vendor.strix.accessories-support-ndk-defaults",
     shared_libs: [
-        "vendor.lineage.accessories-V1-ndk",
-        "vendor.lineage.accessories-support-ndk",
+        "vendor.strix.accessories-V1-ndk",
+        "vendor.strix.accessories-support-ndk",
     ],
 }

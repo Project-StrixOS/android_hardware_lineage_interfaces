@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-#include <aidl/vendor/lineage/accessories/UeventListener.h>
+#include <aidl/vendor/strix/accessories/UeventListener.h>
 
 #define LOG_TAG "UeventListener"
 
@@ -15,7 +15,7 @@
 
 namespace aidl {
 namespace vendor {
-namespace lineage {
+namespace strix {
 namespace accessories {
 
 static constexpr int kUeventBufferSize = 64 * 1024;
@@ -127,6 +127,6 @@ void UeventListener::stop() {
 }
 
 }  // namespace accessories
-}  // namespace lineage
+}  // namespace strix
 }  // namespace vendor
 }  // namespace aidl

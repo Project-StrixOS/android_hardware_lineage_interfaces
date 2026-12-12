@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-#include <aidl/vendor/lineage/accessories/Accessory.h>
+#include <aidl/vendor/strix/accessories/Accessory.h>
 
 #define LOG_TAG "Accessory"
 
@@ -11,7 +11,7 @@
 
 namespace aidl {
 namespace vendor {
-namespace lineage {
+namespace strix {
 namespace accessories {
 
 ::ndk::ScopedAStatus Accessory::getAccessoryInfo(AccessoryInfo* _aidl_return) {
@@ -130,6 +130,6 @@ void Accessory::onRequestDataLinkConnection() {
 }
 
 }  // namespace accessories
-}  // namespace lineage
+}  // namespace strix
 }  // namespace vendor
 }  // namespace aidl

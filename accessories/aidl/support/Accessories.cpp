@@ -3,17 +3,17 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-#include <aidl/vendor/lineage/accessories/Accessories.h>
+#include <aidl/vendor/strix/accessories/Accessories.h>
 
 #define LOG_TAG "Accessories"
 
-#include <aidl/vendor/lineage/accessories/Accessory.h>
+#include <aidl/vendor/strix/accessories/Accessory.h>
 #include <android-base/logging.h>
 #include <algorithm>
 
 namespace aidl {
 namespace vendor {
-namespace lineage {
+namespace strix {
 namespace accessories {
 
 ::ndk::ScopedAStatus Accessories::getAccessories(
@@ -105,6 +105,6 @@ void Accessories::removeAccessory(const std::shared_ptr<Accessory>& accessory) {
 }
 
 }  // namespace accessories
-}  // namespace lineage
+}  // namespace strix
 }  // namespace vendor
 }  // namespace aidl

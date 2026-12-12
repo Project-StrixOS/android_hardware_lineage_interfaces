@@ -5,12 +5,12 @@
 
 #pragma once
 
-#include <aidl/vendor/lineage/accessories/Accessory.h>
-#include <aidl/vendor/lineage/accessories/BnAccessory.h>
+#include <aidl/vendor/strix/accessories/Accessory.h>
+#include <aidl/vendor/strix/accessories/BnAccessory.h>
 
 namespace aidl {
 namespace vendor {
-namespace lineage {
+namespace strix {
 namespace accessories {
 
 /**
@@ -26,6 +26,6 @@ class DummyAccessory : public Accessory {
 };
 
 }  // namespace accessories
-}  // namespace lineage
+}  // namespace strix
 }  // namespace vendor
 }  // namespace aidl

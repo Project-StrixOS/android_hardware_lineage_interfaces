@@ -1,4 +1,4 @@
-# vendor.lineage.accessories
+# vendor.strix.accessories
 
 ## `IAccessories`
 
@@ -40,7 +40,7 @@ framework.
 
 ## Support library
 
-The static support library `vendor.lineage.accessories-support-ndk` contains a few classes that will
+The static support library `vendor.strix.accessories-support-ndk` contains a few classes that will
 help with the implementation of the `IAccessories` interface and its accessories.
 
 The fastest way to include it is by adding the following line to your `cc_binary` rule:
@@ -48,7 +48,7 @@ The fastest way to include it is by adding the following line to your `cc_binary
 ```soong
 cc_binary {
     ...
-    defaults: ["vendor.lineage.accessories-support-ndk-defaults"],
+    defaults: ["vendor.strix.accessories-support-ndk-defaults"],
     ...
 }
 ```

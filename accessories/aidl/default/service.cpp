@@ -9,7 +9,7 @@
 #include <android/binder_manager.h>
 #include <android/binder_process.h>
 
-using aidl::vendor::lineage::accessories::MockAccessories;
+using aidl::vendor::strix::accessories::MockAccessories;
 
 int main() {
     ABinderProcess_setThreadPoolMaxThreadCount(0);

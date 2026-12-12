@@ -12,7 +12,7 @@
 
 namespace aidl {
 namespace vendor {
-namespace lineage {
+namespace strix {
 namespace accessories {
 
 MockAccessories::MockAccessories() {
@@ -48,6 +48,6 @@ MockAccessories::MockAccessories() {
 }
 
 }  // namespace accessories
-}  // namespace lineage
+}  // namespace strix
 }  // namespace vendor
 }  // namespace aidl

@@ -11,7 +11,7 @@
 
 namespace aidl {
 namespace vendor {
-namespace lineage {
+namespace strix {
 namespace accessories {
 
 DummyAccessory::DummyAccessory(const AccessoryInfo& accessoryInfo) {
@@ -27,6 +27,6 @@ DummyAccessory::DummyAccessory(const AccessoryInfo& accessoryInfo) {
 }
 
 }  // namespace accessories
-}  // namespace lineage
+}  // namespace strix
 }  // namespace vendor
 }  // namespace aidl
